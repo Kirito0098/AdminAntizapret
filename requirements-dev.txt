@@ -4,7 +4,7 @@
 -r requirements.txt
 
 # Test runner (moved here out of the production requirements.txt).
-pytest==9.0.3
+pytest==9.1.1
 
 # Linter / import sorter.
 ruff>=0.15.17,<1.0
