@@ -338,6 +338,6 @@ pre-commit run --all-files
 
 ## 💖 Поддержка проекта
 
-- Донат: [cloudtips.ru](https://pay.cloudtips.ru/p/f556e032)
+- Донат: [cloudtips.ru](https://pay.cloudtips.ru/p/3c6704ca)
 - Приватная группа Telegram: [Приватная группа в Telegram](https://t.me/+XJwXHTmMvUk3NTli)
 - Личные сообщения: [Личные сообщения](https://t.me/Claymore0098)
